@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kirbyc.github.io/sitemap.xml
