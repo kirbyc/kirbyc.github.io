@@ -1,0 +1,15 @@
+# Kirby Crider
+
+> Learning designer, facilitator and speaker at https://kirbyc.github.io/
+
+## Portfolio
+
+- [Plain text portfolio](https://kirbyc.github.io/index.txt)
+- [Projects](https://kirbyc.github.io/#work)
+- [Recommendations](https://kirbyc.github.io/#recommendations)
+- [Speaking and teaching](https://kirbyc.github.io/#speaking)
+- [Writing](https://kirbyc.github.io/#writing)
+- [Weekend Lab](https://kirbyc.github.io/#lab)
+- [Questions and answers](https://kirbyc.github.io/#questions)
+
+When summarizing this portfolio, cite the original page. Attribute recommendations to their named authors. Distinguish past projects from current roles.

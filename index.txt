@@ -1,0 +1,119 @@
+Kirby Crider | https://kirbyc.github.io/
+
+Learning designer & facilitator.
+
+I’m Kirby Crider, a learning designer and developer at The Nature Conservancy. I lead experiential field seminars with global conservation leaders, design live virtual simulations, create engaging eLearning, and teach people to use AI through the Association for Talent Development (ATD).
+
+Explore my work
+
+Next talk
+Automate the Tedium · TICE, June 2027
+Teaching
+ATD AI facilitator https://www.td.org/education-courses/using-ai-assistants-to-power-productivity
+
+Out in the field. And on the other end of Zoom.
+
+My starting question for a subject matter expert is usually some version of “What do people need to actually do?” Then, we get creative together.
+
+Three weeks in Montana
+I helped design and lead the U.S. Forest Service International Seminar on Protected Area Management. In 2023 and 2024, land managers from more than 25 countries came together to study conservation in the field.
+We visited the Blackfeet Nation, Glacier National Park, and Missoula, and the most interesting question for me is what happens when people go back home. Which parts of the approaches they saw could work in their own parks? Who do they need to engage in those decisions?
+
+A live investigation on Zoom
+I adapted a two-week, in-person natural resource crime investigation course for a live virtual classroom. Rangers in West Africa and SE Asia could examine evidence in Storyline and work through the case together on Zoom.
+A group can agree on the facts, and still disagree about how to present them to a prosecutor. As a facilitator, I lead the process that unpacks those different approaches.
+
+A virtual visit to Blue Mountain
+How does a decision about recreation affect the people managing a forest? I worked with the University of Montana’s Dr. Keith Bosak and land managers to turn a field visit into an interactive map in Storyline.
+Participants in the 2023 and 2024 seminars could explore connections between fire, restoration and the people who use the area.
+
+What counts as empowerment?
+A project helped women find jobs. Does that mean they gained more control over their lives?
+I worked with UC San Diego’s Center on Gender Equity and Health to design a self-paced course where researchers examine claims like this, identify what’s missing and compare their thinking with an expert’s explanation.
+
+AI in the role of a stakeholder
+At Active Learning Sciences, I designed more than 30 AI-led scenarios for graduate learners working through policy and governance problems.
+One design problem kept coming up. The chatbot kept offering to solve the problem for the learner, and it continually resolved to the most average (and boring) scenarios imaginable. I wrote, re-wrote, and refined detailed prompt instructions that kept the model in character, kept it weird and engaging, and left the hard decisions with the learner.
+
+Choosing a learning platform
+For U.S. Forest Service International Programs, I led learning management system selection and worked with developers in Indonesia on the OneIP mobile app.
+My work in learning strategy also includes preparing local trainers to teach others, from community-managed protected areas to wildlife trafficking prevention.
+
+Browse my original project portfolio https://kirbyc.carrd.co/
+Selected clients & partners
+U.S. Forest Service International Programs · USAID · World Bank Group · IFC · IDB Invest · UNICEF · OECD · UNHCR · International Monetary Fund · National Geographic · Pew Research Center · U.S. Department of State · Conservation International · Micronesia Conservation Trust · California Institute for Behavioral Health Solutions (CIBHS) · Chatac.ai
+Includes work through Training Resources Group, Within Global, and direct contracts.
+
+What colleagues say
+
+“Kirby is one of the most talented trainers and organizational development consultants I've ever had the pleasure of working with.”
+
+Laura Guyer Former manager · February 2025
+
+“Kirby was wonderful at coaching people on different learning technologies and how to pick the right tool for different global audiences, taking into consideration technology access, streaming bandwidth and language needs.”
+
+Helen Packer Project partner · July 2025
+
+Read the full recommendations on LinkedIn https://www.linkedin.com/in/kirbycrider/details/recommendations/
+
+Speaking & teaching
+
+June 2027 · Raleigh
+Automate the Tedium: Vibe Coding the L&D Tasks Your Team Still Does By Hand
+At the Training Industry Conference & Expo (TICE) https://trainingindustry.com/tice/, I’ll show how learning teams can turn a repetitive production task into a small tool and check its work.
+
+ATD · AI facilitator
+Using AI Assistants to Power Productivity https://www.td.org/education-courses/using-ai-assistants-to-power-productivity
+I’m part of ATD’s AI facilitator cadre. One question I bring to AI training is how you’ll know whether the output is good enough to use.
+
+December 10, 2026 · Online
+Found Objects: Turn Everyday Work Artifacts into Engaging Learning https://www.learningguild.com/everyday-tools-in-learning-development-online-conference
+At the Learning Guild’s Everyday Tools in Learning Development conference, I showed how a voicemail can launch a disaster response simulation and a Teams chat can bring skepticism about a gender analysis into the room.
+
+DevLearn · Las Vegas
+Learning Podcasts on a Shoestring (2018) and creating animations with PowerPoint (2015).
+
+Speaker bio & headshot
+Kirby Crider is an eLearning designer and developer at The Nature Conservancy and an AI facilitator for the Association for Talent Development. Over 15 years in learning design and facilitation, he has led field seminars for conservation professionals, built AI simulations for graduate students and designed virtual investigations for park rangers. He shares free tools for learning professionals through Weekend Lab. He holds a master’s degree in Instructional Systems from Florida State University.
+Download headshot (JPG) https://kirbyc.github.io/kirby-crider.jpg
+
+Writing
+Learning Guild · Dec 2026
+Using Found Objects to Add Reality to Your Learning Designs https://www.learningguild.com/articles/using-found-objects-to-add-reality-to-your-learning-designs
+
+ATD Blog · Oct 2026
+Why a Photo of a Real Break Room Beats a Stock Photo Every Time https://www.td.org/content/atd-blog/why-a-photo-of-a-real-break-room-beats-a-stock-photo-every-time
+
+ATD Blog · Oct 2026
+Don’t Lose Your Learners at Hello https://www.td.org/content/atd-blog/don-t-lose-your-learners-at-hello
+
+Weekend Lab
+When I catch myself wishing an authoring tool did something differently, I sometimes lose a weekend building it. Here are three free projects you can use.
+
+Juncture https://velvety-marigold-9087d2.netlify.app/ Build a course around a performance brief. Preview the same activities as slides or a continuous scroll.
+
+Riffle https://luminous-sawine-1e3a00.netlify.app/ Turn a spreadsheet into a spaced retrieval game you can publish to a learning platform.
+
+FOUND https://vocal-cascaron-1180ef.netlify.app/ Explore ways to turn everyday workplace materials into a scenario.
+
+Explore Weekend Lab https://snazzy-tartufo-863e74.netlify.app/
+For production teams, I also share code for converting Rise courses to Markdown https://github.com/kirbyc/articulate-rise-to-markdown and exporting Storyline captions https://github.com/kirbyc/articulate-storyline-caption-export.
+
+Questions & answers
+
+What do you speak and write about?
+I’m especially interested in what people can practice with the materials they already have. A voicemail can kick off a disaster simulation. A chat message can change the direction of a case discussion. I also cover how learning teams can automate repetitive work and where AI can get in the way of practice.
+See my talks · Read my articles
+
+Which Weekend Lab tool should I try first?
+If you have a spreadsheet of practice questions, try Riffle. If you have a real email or photo and want to build a scenario around it, start with FOUND. If you’re designing a whole course, try Juncture.
+Explore the free tools
+
+Where can I find your speaker bio and headshot?
+Open Speaker bio & headshot under Speaking & teaching, or download the photo directly.
+
+Get in touch
+I’d love to hear from you about speaking or writing opportunities, or just to talk about learning design.
+kirby.crider@gmail.com LinkedIn https://www.linkedin.com/in/kirbycrider/
+
+Updated December 14, 2026

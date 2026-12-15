@@ -72,3 +72,15 @@ aside svg{width:23px;fill:currentColor}
  .cases .featured img{order:0;max-width:460px}
  aside a{margin-top:6px}
 }
+
+#recommendations{margin-top:64px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:36px 6%;margin:26px 0}
+.quotes figure{margin:0;border-top:4px solid var(--gold);padding-top:22px;display:flex;flex-direction:column}
+.quotes blockquote{margin:0 0 24px;font-size:clamp(21px,1.85vw,27px);line-height:1.38;letter-spacing:-.024em;flex:1}
+.quotes figcaption{font-size:16px}
+.quotes strong{display:block;font-size:18px}
+#questions{border-top:2px solid}
+#questions details{background:transparent;border-top:1px solid #10393655;padding:22px 0}
+#questions summary{font-size:clamp(19px,2vw,25px);letter-spacing:-.03em}
+.updated{margin-top:32px;display:block}
+@media(max-width:800px){.quotes{grid-template-columns:1fr}}
