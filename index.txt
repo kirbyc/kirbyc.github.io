@@ -19,25 +19,43 @@ Three weeks in Montana
 I helped design and lead the U.S. Forest Service International Seminar on Protected Area Management. In 2023 and 2024, land managers from more than 25 countries came together to study conservation in the field.
 We visited the Blackfeet Nation, Glacier National Park, and Missoula, and the most interesting question for me is what happens when people go back home. Which parts of the approaches they saw could work in their own parks? Who do they need to engage in those decisions?
 
+The result
+Land managers from more than 25 countries developed detailed action plans to apply what they learned to conservation challenges in their own communities. The bonds they formed have lasted, too. The WhatsApp chat is still going!!
+
 A live investigation on Zoom
 I adapted a two-week, in-person natural resource crime investigation course for a live virtual classroom. Rangers in West Africa and SE Asia could examine evidence in Storyline and work through the case together on Zoom.
 A group can agree on the facts, and still disagree about how to present them to a prosecutor. As a facilitator, I lead the process that unpacks those different approaches.
+
+The result
+Teams of investigators interviewed witnesses, collected evidence, and presented their case to a simulated prosecutor, all without leaving Zoom. They were preparing for real investigations and prosecutions of arson, wildlife trafficking, and timber trafficking.
 
 A virtual visit to Blue Mountain
 How does a decision about recreation affect the people managing a forest? I worked with the University of Montana’s Dr. Keith Bosak and land managers to turn a field visit into an interactive map in Storyline.
 Participants in the 2023 and 2024 seminars could explore connections between fire, restoration and the people who use the area.
 
+The result
+Two cohorts of international land managers could revisit the site from anywhere in the world, exploring how individual management decisions affect a social-ecological system.
+
 What counts as empowerment?
 A project helped women find jobs. Does that mean they gained more control over their lives?
 I worked with UC San Diego’s Center on Gender Equity and Health to design a self-paced course where researchers examine claims like this, identify what’s missing and compare their thinking with an expert’s explanation.
+
+The result
+Researchers practiced identifying gender empowerment measures in real survey data and can now spot conclusions their evidence couldn’t support.
 
 AI in the role of a stakeholder
 At Active Learning Sciences, I designed more than 30 AI-led scenarios for graduate learners working through policy and governance problems.
 One design problem kept coming up. The chatbot kept offering to solve the problem for the learner, and it continually resolved to the most average (and boring) scenarios imaginable. I wrote, re-wrote, and refined detailed prompt instructions that kept the model in character, kept it weird and engaging, and left the hard decisions with the learner.
 
+The result
+Graduate learners at an experimental online university practiced navigating competing interests, negotiating trade-offs, and making policy decisions as they prepared for governance positions around the world.
+
 Choosing a learning platform
 For U.S. Forest Service International Programs, I led learning management system selection and worked with developers in Indonesia on the OneIP mobile app.
 My work in learning strategy also includes preparing local trainers to teach others, from community-managed protected areas to wildlife trafficking prevention.
+
+The result
+The Forest Service’s International Programs gained a durable learning platform and companion mobile app designed to support conservation professionals around the world. Together, they expanded the program’s reach for training in wildland firefighting, disaster response, and land management.
 
 Browse my original project portfolio https://kirbyc.carrd.co/
 Selected clients & partners
@@ -116,4 +134,4 @@ Get in touch
 I’d love to hear from you about speaking or writing opportunities, or just to talk about learning design.
 kirby.crider@gmail.com LinkedIn https://www.linkedin.com/in/kirbycrider/
 
-Updated December 14, 2026
+Updated December 15, 2026
